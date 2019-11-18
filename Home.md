@@ -14,12 +14,12 @@ This tutorial assumes you are using the lastest [EEGLAB](https://github.com/sccn
 
 ## Tutorial pages
 
-1. [EEGLAB STUDY factorial design](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1---EEGLAB-STUDY---factorial-design): set-up the STUDY and the factorial design (Faces x Repetition), precompute your measure of interest, and run LIMO tools to get each subject analyzed.
-2. [Repeated Measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2---Repeated-Measures-ANOVA): take the subjects [GLM](https://en.wikipedia.org/wiki/General_linear_model) parameter estimates to set-up the 3 (Faces) x 3 (Repetition) Repeated measures ANOVA and plot results.
-3. Post hoc contrasts for Repeated Measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/3---Post-hoc-contrasts-for-Repeated-Measures-ANOVA): run post-hoc tests to compare conditions 
-4. [Make Averages reflecting your analysis](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/4-Make-Averages-reflecting-your-analysis) Make additional plots to reflect the initial data 
-5. [EEGLAB STUDY Revised: using contrasts](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/5-EEGLAB-STUDY-Revised:-using-contrasts): what if you want to discard the repetition factor? making two new designs with contrasts - faces only or faces vs scrambled.
-6. [ANOVA for one factor vs One sample t-test on contrasts](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/6-ANOVA-for-one-factor-vs-One-sample-t-test-on-contrasts): testing two 2nd level analysis for the same question (faces different from faces)
-7. [EEGLAB STUDY Revised again: categorical and continuous variables](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/7-EEGLAB-STUDY-Revised-again:-categorical-and-continuous-variables): Let's look at the repetition factor as a measure of distance.
+1. **[EEGLAB STUDY factorial design](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1---EEGLAB-STUDY---factorial-design)**: set-up the STUDY and the factorial design (Faces x Repetition), precompute your measure of interest, and run LIMO tools to get each subject analyzed.
+2. **[Repeated Measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2---Repeated-Measures-ANOVA)**: take the subjects [GLM](https://en.wikipedia.org/wiki/General_linear_model) parameter estimates to set-up the 3 (Faces) x 3 (Repetition) Repeated measures ANOVA and plot results.
+3. **[Post hoc contrasts for Repeated Measures ANOVA](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/3---Post-hoc-contrasts-for-Repeated-Measures-ANOVA)**: run post-hoc tests to compare conditions 
+4. **[Make Averages reflecting your analysis](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/4-Make-Averages-reflecting-your-analysis)**: Make additional plots to reflect the initial data 
+5. **[EEGLAB STUDY Revised: using contrasts](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/5-EEGLAB-STUDY-Revised:-using-contrasts)**: what if you want to discard the repetition factor? making two new designs with contrasts - faces only or faces vs scrambled.
+6. **[ANOVA for one factor vs One sample t-test on contrasts](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/6-ANOVA-for-one-factor-vs-One-sample-t-test-on-contrasts)**: testing two 2nd level analysis for the same question (faces different from faces)
+7. ****[EEGLAB STUDY Revised again: categorical and continuous variables](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/7-EEGLAB-STUDY-Revised-again:-categorical-and-continuous-variables)****: Let's look at the repetition factor as a measure of distance.
 
  
