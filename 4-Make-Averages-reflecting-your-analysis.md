@@ -1,1 +1,0 @@
-# Making averages data
