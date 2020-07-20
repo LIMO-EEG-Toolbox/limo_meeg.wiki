@@ -5,3 +5,4 @@
 # Within Subject Categorical Designs
 - [1 way repeated measures ANOVA (Famous, Unfamiliar, Scrambled faces as conditions)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-One-way-repeated-measures-ANOVA-(Famous,-Unfamiliar,-Scrambled-faces-as-conditions)))
 - [One way repeated measures ANOVA revised (Famous, Unfamiliar, Scrambled faces as 1st level contrasts)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-Within-subjects-categorical-designs:-1-way-repeated-measures-ANOVA-(Famous,-Unfamiliar,-Scrambled-faces-as-conditions))
+- Summary-statistics to measure and report effects and effect sizes (https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/4.-Summary-statistics:-Effects-and-Effect-sizes)
