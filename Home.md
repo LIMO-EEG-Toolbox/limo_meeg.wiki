@@ -12,6 +12,8 @@ The tutorial is using [Wakeman and Henson (2015)](https://www.nature.com/article
 
 This tutorial assumes you are using the lastest [EEGLAB](https://github.com/sccn/eeglab) version that uses [STUDY](https://sccn.ucsd.edu/wiki/Chapter_02:_STUDY_Creation) to link with [LIMO tools](https://github.com/LIMO-EEG-Toolbox/limo_tools).
 
+More details on data and preprocessing can be found on the [preliminaries page](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preliminaries).
+
 ## Tutorial pages
 
 
