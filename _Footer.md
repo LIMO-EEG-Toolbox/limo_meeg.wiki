@@ -1,0 +1,1 @@
+Next: [Within subjects categorical designs: 1 way repeated measures ANOVA (Famous, Unfamiliar, Scrambled faces as conditions)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-One-way-repeated-measures-ANOVA-(Famous,-Unfamiliar,-Scrambled-faces-as-conditions))
