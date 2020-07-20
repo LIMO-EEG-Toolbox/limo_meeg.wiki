@@ -16,6 +16,10 @@ More details on data and preprocessing can be found on the [preliminaries page](
 
 ## Tutorial pages
 
+The tutorial is split into 3 main sections
+- Within subject designs, which also include pages on summary statistics and effect sizes
+- Between subject designs
+- Design that include continuous regressors at the 1st and/or 2nd level
 
 
  
