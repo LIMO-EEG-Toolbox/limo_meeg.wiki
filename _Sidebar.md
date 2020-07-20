@@ -7,4 +7,4 @@
 - [One way repeated measures ANOVA revised (Famous, Unfamiliar, Scrambled faces as 1st level contrasts)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/3.--One-way-repeated-measures-ANOVA-revised-(Famous,-Unfamiliar,-Scrambled-faces-as-1st-level-contrasts))
 - [Summary statistics to measure and report effects and effect sizes](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/4.-Summary-statistics:-Effects-and-Effect-sizes)
 - [One sample t-test (contrasting Full Faces vs Scrambled Faces at the subject level)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/5.-One-sample-t-test-(contrasting-Full-Faces-vs-Scrambled-Faces-at-the-subject-level))
-- Summary statistics of differences
+- [Summary statistics of differences](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/6.-Summary-statistics-of-differences)
