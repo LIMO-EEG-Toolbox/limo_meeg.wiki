@@ -17,10 +17,11 @@ More details on data and preprocessing can be found on the [preliminaries page](
 ## Tutorial pages
 
 The tutorial is split into 4 main sections (see tab on the right)
-- [Preprocessing](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preliminaries)
-- Within Subject Categorical Designs
-- Between subject designs
-- Design that include continuous regressors at the 1st and/or 2nd level
+- [Preprocessing](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preprocessing)
+- [Within Subject Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-Within_Subject_Categorical_Designs)
+- 
+- Between subject designs (coming soon)
+- Design that include continuous regressors at the 1st and/or 2nd level (coming soon)
 
 
  
