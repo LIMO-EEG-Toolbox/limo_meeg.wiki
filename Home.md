@@ -10,9 +10,7 @@ Whatever you display using LIMO plotting functions, all the variables are return
 
 The tutorial is using [Wakeman and Henson (2015)](https://www.nature.com/articles/sdata20151) face data. In short, famous, unfamiliar and scrambled faces were presented, and repeated immediately or later. Subjects had to do a judgment task orthogonal to the design to keep them engaged. The EEG channels were extracted and preprocessed. Data can be found [here](https://openneuro.org/datasets/ds002718/versions/1.0.2) in BIDS format.
 
-This tutorial assumes you are using the latest [EEGLAB](https://github.com/sccn/eeglab) version that uses [STUDY](https://sccn.ucsd.edu/wiki/Chapter_02:_STUDY_Creation) to link with [LIMO tools](https://github.com/LIMO-EEG-Toolbox/limo_tools).
-
-More details on data and preprocessing can be found on the [preliminaries page](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preliminaries).
+This tutorial assumes you are using the latest [EEGLAB](https://github.com/sccn/eeglab) version (2020.0 or later) that uses [STUDY](https://sccn.ucsd.edu/wiki/Chapter_02:_STUDY_Creation) to link with [LIMO tools](https://github.com/LIMO-EEG-Toolbox/limo_tools).
 
 ## Tutorial pages
 
