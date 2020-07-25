@@ -17,7 +17,7 @@ More details on data and preprocessing can be found on the [preliminaries page](
 ## Tutorial pages
 
 The tutorial is split into 4 main sections (see tab on the right)
-- Preliminaries
+- Preprocessing
 - Within Subject Categorical Designs
 - Between subject designs
 - Design that include continuous regressors at the 1st and/or 2nd level
