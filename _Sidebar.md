@@ -1,5 +1,5 @@
 # [Home](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki)
-# [Preprocessing](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preliminaries)
+# [Preprocessing](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preprocessing)
 - getting the data
 - preprocessing
 # Within Subject Categorical Designs
