@@ -1,2 +1,2 @@
-[Regression among subjects]
-[regression at the trial level]
+- [Regression among subjects](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-among-subjects)
+- [Regression at the trial level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-at-the-trial-level)
