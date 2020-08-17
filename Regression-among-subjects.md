@@ -1,0 +1,3 @@
+In the between subjects’ ANOVA with repeated factor, we artificially split subjects by into young and old subjects. Such post-hoc splitting is not recommended and typically create spurious results. Instead, we could test how much age influences face perception. For this, we will use the contrast faces vs scrambled computed previously in the one sample t-test. Note that linearity means the data equal the sum of regressors scaled, and normality of residuals is necessary for valid inference, not that regressors need to have some special shape, so here we will use age and age^2. 
+
+You need to create the age variable – for that we simply take the participants.tsv file. Don’t worry about the missing values, LIMO will simply remove those subjects for which there are no values.
