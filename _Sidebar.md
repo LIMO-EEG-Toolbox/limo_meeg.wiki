@@ -14,7 +14,7 @@
 
 # [Between Subjects Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-Subjects-Categorical-Designs)
 - [Between subjects’ ANOVAs with repeated factors](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-subjects%E2%80%99-ANOVAs-with-repeated-factors)
-- [Two sample t-tests]
+- [Two sample t-tests](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Two-sample-t-tests)
 
 # [Designs with Continuous variables]
 - [Regression among subjects]
