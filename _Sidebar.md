@@ -16,6 +16,6 @@
 - [Between subjects’ ANOVAs with repeated factors](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-subjects%E2%80%99-ANOVAs-with-repeated-factors)
 - [Two sample t-tests](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Two-sample-t-tests)
 
-# [Designs with Continuous variables]
+# [Designs with Continuous variables](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Designs-with-Continuous-variables/)
 - [Regression among subjects](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-among-subjects)
 - [Regression at the trial level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-at-the-trial-level)
