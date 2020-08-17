@@ -7,7 +7,13 @@ Group 3: subjects 4, 6, 7, 13, 19 unspecified
 ![Figure 35. Edit study](https://github.com/LIMO-EEG-Toolbox/limo_meeg/blob/master/resources/images/35.jpg) 
 _Figure 35. Editing STUDY adding groups_
 
+You can update the study using pop_study typing in command line:
+`pop_study`
+
 Estimate the models, selecting the 1st design with face type only. As before, text files are created, with additionally a split per group of LIMO/Beta/con files. 
 
+From here, we can perform two 2nd level analyses:
+- [Between subjects’ ANOVAs with repeated factors](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-subjects%E2%80%99-ANOVAs-with-repeated-factors)
+- [Two sample t-tests](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Two-sample-t-tests)
 
 
