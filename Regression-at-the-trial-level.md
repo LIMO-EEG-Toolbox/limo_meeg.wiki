@@ -1,1 +1,3 @@
-In previous analyses, the repetition levels were either averaged or used as a categorical variable. Here, we instead used the number of trials between each repetition of the same stimulus – thus for a given subject we have 3 conditions (familiar faces, unfamiliar faces and scrambled faces) and one continuous variables (the distance between repeat of a stimulus). 
+In previous analyses, the repetition levels were either averaged or used as a categorical variable. Here, we instead used the number of trials between each repetition of the same stimulus – thus for a given subject we have 3 conditions (familiar faces, unfamiliar faces and scrambled faces) and one continuous variables (the distance between the repeat of a stimulus). 
+
+[Fixing an issue with STUDY GUI and posting ASAP]
