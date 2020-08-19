@@ -18,4 +18,4 @@
 
 # [Designs with Continuous variables](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Designs-with-Continuous-variables/)
 - [Regression among subjects](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/11.-Regression-among-subjects)
-- [Regression at the trial level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-at-the-trial-level)
+- [Regression at the trial level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/12.-Regression-at-the-trial-level)
