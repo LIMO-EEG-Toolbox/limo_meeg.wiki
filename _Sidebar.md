@@ -17,5 +17,5 @@
 - [Two sample t-tests](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/10.-Two-sample-t-tests)
 
 # [Designs with Continuous variables](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Designs-with-Continuous-variables/)
-- [Regression among subjects](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-among-subjects)
+- [Regression among subjects](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/11.-Regression-among-subjects)
 - [Regression at the trial level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Regression-at-the-trial-level)
