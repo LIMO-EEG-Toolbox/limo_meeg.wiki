@@ -16,7 +16,7 @@ This tutorial assumes you are using the latest [EEGLAB](https://github.com/sccn/
 
 The tutorial is split into 4 main sections (see also tab on the right for direct access to subsections)
 - [Preprocessing - STUDY integration](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preprocessing)
-- [Within Subject Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-Within_Subject_Categorical_Designs)
+- [Within Subject Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-Within-Subject-Categorical-Designs)
 - [Between subject designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-Subjects-Categorical-Designs)
 - [Design that includes continuous regressors at the 1st and/or 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Designs-with-Continuous-variables)
 
