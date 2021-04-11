@@ -9,7 +9,7 @@
 - [Summary statistics to measure and report effects and effect sizes](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/4.-Summary-statistics:-Effects-and-Effect-sizes)
 - [One sample t-test (contrasting Full Faces vs Scrambled Faces at the subject level)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/5.-One-sample-t-test-(contrasting-Full-Faces-vs-Scrambled-Faces-at-the-subject-level))
 - [Summary statistics of differences](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/6.-Summary-statistics-of-differences)
-- [Two-way ANOVA (Faces x Repetition)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/7.-Two-way-ANOVA-(Faces-x-Repetition))
+- [Two-ways ANOVA (Faces x Repetition)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/7.-Two-ways-ANOVA-(Faces-x-Repetition))
 - [Paired t-test (Famous vs Unfamiliar)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/8.-Paired-t-test-(Famous-vs-Unfamiliar))
 
 # [Between Subjects Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-Subjects-Categorical-Designs)
