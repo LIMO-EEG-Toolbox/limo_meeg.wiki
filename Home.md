@@ -12,13 +12,5 @@ The tutorial is using [Wakeman and Henson (2015)](https://www.nature.com/article
 
 This tutorial assumes you are using the latest [EEGLAB](https://github.com/sccn/eeglab) version (2020.0 or later) that uses [STUDY](https://sccn.ucsd.edu/wiki/Chapter_02:_STUDY_Creation) to link with [LIMO tools](https://github.com/LIMO-EEG-Toolbox/limo_tools).
 
-## Tutorial pages
-
-The tutorial is split into 4 main sections (see also tab on the right for direct access to subsections)
-- [Preprocessing - STUDY integration](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preprocessing)
-- [Within Subject Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/2.-Within-Subject-Categorical-Designs)
-- [Between subject designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Between-Subjects-Categorical-Designs)
-- [Design that includes continuous regressors at the 1st and/or 2nd level](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/Designs-with-Continuous-variables)
-
 
  
