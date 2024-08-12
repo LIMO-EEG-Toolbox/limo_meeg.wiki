@@ -2,7 +2,7 @@
 
 # [Access Scripts reproducing the tutorial](https://github.com/LIMO-EEG-Toolbox/limo_meeg/tree/master/resources/code)
 
-# [Preprocessing](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/1.-Preprocessing)
+# [Preprocessing](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/01.-Preprocessing)
 - getting the data
 - preprocessing
 
