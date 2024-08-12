@@ -7,7 +7,7 @@
 - preprocessing
 
 # [Within Subject Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/02.-Within-Subject-Categorical-Designs)
-- [One way repeated measures ANOVA (Famous, Unfamiliar, Scrambled faces as conditions)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/03.1.-One-way-repeated-measures-ANOVA-(Famous,-Unfamiliar,-Scrambled-faces-as-conditions)))
+- [One way repeated measures ANOVA (Famous, Unfamiliar, Scrambled faces as conditions)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/03.1.-One-way-repeated-measures-ANOVA-(Famous,-Unfamiliar,-Scrambled-faces-as-conditions))
 - [One way repeated measures ANOVA revised (Famous, Unfamiliar, Scrambled faces as 1st level contrasts)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/03.2.--One-way-repeated-measures-ANOVA-revised-(Famous,-Unfamiliar,-Scrambled-faces-as-1st-level-contrasts))
 - [Summary statistics to measure and report effects and effect sizes](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/04.-Summary-statistics:-Effects-and-Effect-sizes)
 - [One sample t-test (contrasting Full Faces vs Scrambled Faces at the subject level)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/05.-One-sample-t-test-(contrasting-Full-Faces-vs-Scrambled-Faces-at-the-subject-level))
