@@ -17,8 +17,8 @@
 - [Paired t-test (Famous vs Unfamiliar)](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/08.-Paired-t-test-(Famous-vs-Unfamiliar))
 
 # Between Subjects Analysis
-- [Between subjects’ ANOVAs with repeated factors](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/09.1.-Between-subjects%E2%80%99-ANOVAs-with-repeated-factors)
-- [Between Subjects Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/09.2.-Between-Subjects-Categorical-Designs)
+- [Between Subjects Categorical Designs](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/09.1.-Between-Subjects-Categorical-Designs)
+- [Between subjects’ ANOVAs with repeated factors](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/09.2.-Between-subjects%E2%80%99-ANOVAs-with-repeated-factors)
 - [Two sample t-tests](https://github.com/LIMO-EEG-Toolbox/limo_meeg/wiki/10.-Two-sample-t-tests)
 
 # Designs with Continuous variables
